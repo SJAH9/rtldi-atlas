@@ -9,8 +9,8 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
-  "background_color": "#fcfdfc",
-  "theme_color": "#16755f",
+  "background_color": "#ffffff",
+  "theme_color": "#12344c",
   "categories": ["education", "reference"],
   "icons": [
     {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},

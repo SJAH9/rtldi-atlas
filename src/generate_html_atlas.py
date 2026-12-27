@@ -952,6 +952,7 @@ html[data-theme="night"] .card,html[data-theme="night"] td{{background:var(--sit
   body.night-mode .map-container img {{ background: #0f172a !important; border-color: #334155 !important; }}
 {SITE_CHROME_CSS}
 </style>
+<link rel="stylesheet" href="overview-campaign.css">
 </head>
 <body class="bg-slate-100 text-slate-900">
 <div class="max-w-screen-xl mx-auto bg-white min-h-screen shadow-sm site-shell">
@@ -959,10 +960,18 @@ html[data-theme="night"] .card,html[data-theme="night"] td{{background:var(--sit
 
   <!-- Overview and headline metrics -->
   <div class="atlas-overview">
-    <div>
-      <h1 class="atlas-overview-title">Overview</h1>
-      <p class="atlas-overview-subtitle">Institutional protections and their modeled economic effects.</p>
-    </div>
+    <section class="atlas-campaign" aria-labelledby="atlas-overview-title">
+      <div class="atlas-campaign-copy">
+        <p class="atlas-campaign-kicker">RTLDI Atlas · 2026 edition</p>
+        <h1 id="atlas-overview-title" class="atlas-overview-title">Bring excluded capital home</h1>
+        <p class="atlas-overview-subtitle">Nine protections for life shape the conditions in which capital can operate. Explore your country’s published record and the economic opportunity the Atlas estimates.</p>
+        <a class="atlas-campaign-action" href="global_interactive.html">Find your country</a>
+      </div>
+      <figure class="atlas-campaign-visual">
+        <img src="maps/global.svg" alt="Published 2026 world map showing right-to-life protections by country" width="1200" height="620">
+        <figcaption>2026 Atlas · Right-to-Life Protections scores</figcaption>
+      </figure>
+    </section>
 
     <div class="atlas-metrics">
       <div class="atlas-overview-metric">
@@ -986,6 +995,11 @@ html[data-theme="night"] .card,html[data-theme="night"] td{{background:var(--sit
         <div class="text-sm mt-1 text-slate-500">25% institutional cap</div>
       </div>
     </div>
+    <nav class="atlas-campaign-paths" aria-label="Explore the published Atlas">
+      <a href="full_data.html">Published country records<span>Compare scores and find the source behind a national figure.</span></a>
+      <a href="levers.html">The nine protections<span>Read each indicator, threshold, and its source.</span></a>
+      <a href="regression.html">How the estimate is built<span>Inspect the model, its uncertainty, and the estimate cap.</span></a>
+    </nav>
     <details class="atlas-overview-notes"><summary>About this index</summary><p>RTLDI extended to measure capital exclusions: the lost potential GDP where capital is kept out of the economy because the nine protections necessary for it to operate are absent.</p></details>
   </div>
 
@@ -1167,6 +1181,9 @@ document.addEventListener('DOMContentLoaded', boot);
         "regions": embed_regions,
         "nations": embed_nations
     }, indent=2), encoding="utf-8")
+
+    from src.generate_launch_localization import build as build_publications
+    build_publications(HTML_DIR)
 
     print(f"\nHTML atlas written to: {index_path}")
     print(f"Full data view written to: {full_data_path}")

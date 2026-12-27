@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12344c">
+
+<title>Print Atlas | RTLDI Atlas 2026</title>
+<script>
+(function () {
+  var now = new Date();
+  var hour = now.getHours() + now.getMinutes() / 60;
+  document.documentElement.dataset.theme = (hour < 7 || hour >= 19) ? 'night' : 'day';
+})();
+</script>
+<style>
+  :root {
+    --site-bg: #eef2f5;
+    --site-surface: #ffffff;
+    --site-surface-soft: #f5f8fa;
+    --site-ink: #18202b;
+    --site-muted: #5b6770;
+    --site-rule: #c6d1da;
+    --site-accent: #107e65;
+    --site-accent-strong: #0b6754;
+    color-scheme: light;
+  }
+  html[data-theme="night"] {
+    --site-bg: #08111f;
+    --site-surface: #111827;
+    --site-surface-soft: #0f172a;
+    --site-ink: #e5edf7;
+    --site-muted: #9aa9bb;
+    --site-rule: #334155;
+    --site-accent: #2dd4bf;
+    --site-accent-strong: #5eead4;
+    color-scheme: dark;
+  }
+  html { background: var(--site-bg); }
+  body { background: var(--site-bg); color: var(--site-ink); }
+  .site-shell { background: var(--site-surface); color: var(--site-ink); }
+  .site-header {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 100;
+    width: 100%;
+    display: block;
+    padding: 0;
+    border: 0;
+    border-bottom: 1px solid var(--site-rule);
+    background: color-mix(in srgb, var(--site-surface) 96%, transparent);
+    backdrop-filter: blur(12px);
+  }
+  .site-header-inner {
+    min-height: 66px;
+    padding: 10px 24px;
+    display: grid;
+    grid-template-columns: minmax(190px, auto) 1fr;
+    align-items: center;
+    gap: 24px;
+  }
+  .site-brand {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--site-ink);
+    text-decoration: none;
+  }
+  .site-brand-mark {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: var(--site-accent);
+    color: #fff;
+    font-size: 21px;
+    font-weight: 750;
+  }
+  .site-brand-copy { min-width: 0; }
+  .site-brand-name {
+    display: block;
+    font-size: 16px;
+    line-height: 1.15;
+    font-weight: 720;
+    white-space: nowrap;
+  }
+  .site-page-label {
+    display: block;
+    margin-top: 3px;
+    color: var(--site-muted);
+    font-size: 12px;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 260px;
+  }
+  .site-primary-nav {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px;
+  }
+  .site-nav-link {
+    min-height: 38px;
+    padding: 8px 10px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--site-muted);
+    background: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 590;
+    white-space: nowrap;
+  }
+  .site-nav-link:hover {
+    color: var(--site-ink);
+    background: var(--site-surface-soft);
+  }
+  .site-nav-link[aria-current="page"] {
+    color: var(--site-accent-strong);
+    border-bottom-color: var(--site-accent);
+  }
+  .site-nav-link.site-print-link {
+    margin-left: 5px;
+    border: 1px solid var(--site-rule);
+    border-bottom-width: 1px;
+    color: var(--site-ink);
+  }
+  .site-mobile-menu { display: none; }
+  .site-context-nav {
+    min-height: 44px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--site-rule);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    background: var(--site-surface-soft);
+    scrollbar-width: thin;
+  }
+  .site-context-label {
+    margin-right: 5px;
+    color: var(--site-muted);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .site-context-link {
+    padding: 6px 9px;
+    border: 1px solid transparent;
+    color: var(--site-muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .site-context-link:hover {
+    color: var(--site-ink);
+    border-color: var(--site-rule);
+    background: var(--site-surface);
+  }
+  .site-context-link[aria-current="page"] {
+    color: var(--site-accent-strong);
+    border-color: var(--site-rule);
+    background: var(--site-surface);
+  }
+  .site-footer {
+    padding: 24px;
+    border-top: 1px solid var(--site-rule);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    color: var(--site-muted);
+    background: var(--site-surface-soft);
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .site-footer-credit { max-width: 720px; }
+  .site-footer strong { color: var(--site-ink); }
+  .site-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px 14px;
+  }
+  .site-footer a {
+    color: var(--site-accent-strong);
+    text-decoration: none;
+  }
+  .site-footer a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  html[data-theme="night"] .site-shell,
+  html[data-theme="night"] .shell,
+  html[data-theme="night"] .max-w-screen-xl {
+    background: var(--site-surface) !important;
+  }
+  html[data-theme="night"] code {
+    background: #1e293b;
+    color: #dbeafe;
+  }
+  @media (max-width: 980px) {
+    .site-header-inner {
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+      padding: 10px 16px;
+    }
+    .site-primary-nav { display: none; }
+    .site-mobile-menu {
+      position: relative;
+      display: block;
+    }
+    .site-mobile-menu summary {
+      min-width: 74px;
+      min-height: 38px;
+      padding: 8px 11px;
+      border: 1px solid var(--site-rule);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--site-ink);
+      background: var(--site-surface);
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 650;
+      list-style: none;
+    }
+    .site-mobile-menu summary::-webkit-details-marker { display: none; }
+    .site-mobile-menu[open] summary {
+      border-color: var(--site-accent);
+      color: var(--site-accent-strong);
+    }
+    .site-mobile-links {
+      position: absolute;
+      inset-block-start: calc(100% + 8px);
+      inset-inline-end: 0;
+      width: min(290px, calc(100vw - 32px));
+      padding: 8px;
+      border: 1px solid var(--site-rule);
+      background: var(--site-surface);
+      box-shadow: 0 14px 36px rgba(15, 23, 42, .18);
+      display: grid;
+      gap: 2px;
+    }
+    .site-mobile-links .site-nav-link {
+      width: 100%;
+      justify-content: flex-start;
+      border: 0;
+    }
+    .site-mobile-links .site-nav-link[aria-current="page"] {
+      background: var(--site-surface-soft);
+      box-shadow: inset 3px 0 0 var(--site-accent);
+    }
+    .site-mobile-links .site-print-link { margin: 5px 0 0; }
+    .site-context-nav { padding-inline: 16px; }
+    .site-footer {
+      padding: 22px 16px;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .site-footer-links { justify-content: flex-start; }
+  }
+  @media (max-width: 520px) {
+    .site-page-label { max-width: 190px; }
+    .site-brand-name { font-size: 15px; }
+  }
+</style>
+<!-- RTLDI app frame -->
+<link rel="stylesheet" href="embedded.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<script src="bootstrap.js"></script>
+</head>
+<body>
+<div class="site-shell publication-shell">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">
+      <span class="site-brand-mark" aria-hidden="true">R</span>
+      <span class="site-brand-copy">
+        <span class="site-brand-name">RTLDI Atlas</span>
+        <span class="site-page-label">2026 · Print Atlas</span>
+      </span>
+    </a>
+    <nav class="site-primary-nav" aria-label="Primary"><a class="site-nav-link" href="index.html">Overview</a><a class="site-nav-link" href="global_interactive.html">Map</a><a class="site-nav-link" href="full_data.html">Country data</a><a class="site-nav-link" href="levers.html">Methods</a><a class="site-nav-link" href="print.html" aria-current="page">Print Atlas</a><a class="site-nav-link" href="translations.html">Translations</a><a class="site-nav-link" href="about.html">About</a></nav>
+    <details class="site-mobile-menu">
+      <summary>Menu</summary>
+      <nav class="site-mobile-links" aria-label="Primary mobile"><a class="site-nav-link" href="index.html">Overview</a><a class="site-nav-link" href="global_interactive.html">Map</a><a class="site-nav-link" href="full_data.html">Country data</a><a class="site-nav-link" href="levers.html">Methods</a><a class="site-nav-link" href="print.html" aria-current="page">Print Atlas</a><a class="site-nav-link" href="translations.html">Translations</a><a class="site-nav-link" href="about.html">About</a></nav>
+    </details>
+  </div>
+</header>
+<main class="publication-content"><header class="publication-heading">
+<h1>Print Atlas</h1>
+<p>Free PDF editions of the 2026 Atlas for reading offline, printing, and sharing with lawmakers, public authorities, researchers and civil society.</p>
+</header>
+<section aria-labelledby="editions-title">
+<h2 id="editions-title">Available editions</h2>
+<div class="publication-catalog"><article class="publication-card" id="edition-en">
+<img class="publication-cover" src="assets/print-cover-en.png" alt="English Atlas cover" width="340" height="481">
+<div class="publication-card-copy">
+  <h3 lang="en">English</h3>
+  <p class="publication-subtitle">Published reference edition</p>
+  <p>A4 · 290 pages<br>PDF · 10.1 MB</p>
+  <div class="publication-card-actions">
+    <a class="publication-button" href="../atlas/RTLDI_ATLAS_2026_ebook.pdf" download aria-label="Download English print atlas PDF">Download PDF</a>
+    <a class="publication-secondary" href="../atlas/RTLDI_ATLAS_2026_ebook.pdf" target="_blank" rel="noopener" aria-label="Open English print atlas PDF">Open</a>
+  </div>
+</div>
+</article><article class="publication-card" id="edition-fr">
+<img class="publication-cover" src="assets/print-cover-fr.png" alt="Français Atlas cover" width="340" height="481">
+<div class="publication-card-copy">
+  <h3 lang="fr">Français</h3>
+  <p class="publication-subtitle">French accessibility edition</p>
+  <p>A4 · 290 pages<br>PDF · 6.9 MB</p>
+  <div class="publication-card-actions">
+    <a class="publication-button" href="../atlas/RTLDI_ATLAS_2026_fr.pdf" download aria-label="Download Français print atlas PDF">Download PDF</a>
+    <a class="publication-secondary" href="../atlas/RTLDI_ATLAS_2026_fr.pdf" target="_blank" rel="noopener" aria-label="Open Français print atlas PDF">Open</a>
+  </div>
+</div>
+</article><article class="publication-card" id="edition-es">
+<img class="publication-cover" src="assets/print-cover-es.png" alt="Español Atlas cover" width="340" height="481">
+<div class="publication-card-copy">
+  <h3 lang="es">Español</h3>
+  <p class="publication-subtitle">Spanish accessibility edition</p>
+  <p>A4 · 290 pages<br>PDF · 6.9 MB</p>
+  <div class="publication-card-actions">
+    <a class="publication-button" href="../atlas/RTLDI_ATLAS_2026_es.pdf" download aria-label="Download Español print atlas PDF">Download PDF</a>
+    <a class="publication-secondary" href="../atlas/RTLDI_ATLAS_2026_es.pdf" target="_blank" rel="noopener" aria-label="Open Español print atlas PDF">Open</a>
+  </div>
+</div>
+</article></div>
+<p class="publication-edition-note">French and Spanish are accessibility translations of the published English reference edition. The figures, source dates and monetary units are carried through from that edition.</p>
+</section>
+<section class="publication-section" aria-labelledby="printing-title">
+<h2 id="printing-title">How to print a copy</h2>
+<div class="publication-printing-grid">
+<ol>
+<li><strong>Download your preferred language.</strong><p>Save the complete PDF to your computer or device, or provide the file directly to a printer.</p></li>
+<li><strong>Choose a local printing service.</strong><p>A commercial print shop, office copy centre, public library or university reprographics service can print a PDF. <a href="https://www.google.com/maps/search/print+and+copy+shop/" target="_blank" rel="noopener">Find a local print shop</a>.</p></li>
+<li><strong>Ask for an A4 bound copy.</strong><p>Request full-colour pages and double-sided printing, then choose a binding suited to a 290-page reference book. Review a sample page for legibility before printing the full volume.</p></li>
+</ol>
+<aside class="publication-spec" aria-labelledby="spec-title">
+<h3 id="spec-title">Print specification</h3>
+<dl>
+<dt>Paper</dt><dd>A4 (210 × 297 mm)</dd>
+<dt>Pages</dt><dd>290 (145 sheets duplex)</dd>
+<dt>Scale</dt><dd>Actual size</dd>
+<dt>Colour</dt><dd>Full colour</dd>
+<dt>Binding</dt><dd>Long edge; spiral or book binding</dd>
+<dt>Bleed</dt><dd>None required</dd>
+</dl>
+<p>The PDF is free to download. Your chosen printer sets the cost of physical production.</p>
+</aside>
+</div>
+</section>
+<section class="publication-section publication-companion" aria-labelledby="euro-title">
+<div><h3 id="euro-title">Euro-area companion report</h3>
+<p>Published 2026 euro-denominated estimates for the Eurozone, in English.</p></div>
+<div><a href="https://github.com/SJAH9/rtldi-atlas/releases/download/v2026.8.8/RTLDI_EUROZONE_CAPITAL_EXCLUSION_MAP_2026.pdf" target="_blank" rel="noopener">Open the Eurozone PDF</a><br>
+<a href="currency-editions.html">Published euro-area data</a></div>
+</section>
+<section class="publication-section publication-purpose" aria-labelledby="purpose-title">
+<h2 id="purpose-title">Purpose and authorship</h2>
+<p>The Atlas uses publicly available data to estimate potential economic gains associated with adopting protections of the right to life enjoyed in Western countries. Anyone may use the information to bring these protections to the attention of lawmakers and authorities capable of implementing them.</p>
+<p>Produced and published at no cost for the public good by Sid J.A. Hubbard, who identified the deficit and described it in <em>Causality and Attraction: A Continuum of Steady States</em>. The Atlas is independent of the World Bank, banks and funds, and makes no offer to provide or introduce capital. Readers may take the information directly to the appropriate authorities.</p>
+<p><a href="about.html">About the project and how to cite the Atlas</a> · <a href="translations.html">Read the web Atlas in your language</a></p>
+</section></main>
+<footer class="site-footer">
+  <div class="site-footer-credit"><strong><a href="about.html">RTLDI Atlas Project</a></strong><br>Open-source atlas, data pipeline, and generated outputs released under the MIT License.</div>
+  <nav class="site-footer-links" aria-label="Project information">
+    <a href="about.html">About &amp; citation</a>
+    <a href="vdem.html">Sources</a>
+    <a href="print.html">Print Atlas</a>
+    <a href="translations.html">Translations</a>
+    <a href="https://sjah9.github.io/rtldi-atlas/donate.html">Support the atlas</a>
+    <a href="https://github.com/SJAH9/rtldi-atlas">GitHub repository</a>
+  </nav>
+</footer>
+</div>
+<script>
+(function () {
+  function applyAtlasTheme() {
+    var now = new Date();
+    var hour = now.getHours() + now.getMinutes() / 60;
+    var theme = (hour < 7 || hour >= 19) ? 'night' : 'day';
+    var previous = document.documentElement.dataset.theme;
+    document.documentElement.dataset.theme = theme;
+    if (document.body) document.body.classList.toggle('night-mode', theme === 'night');
+    if (previous !== theme) {
+      window.dispatchEvent(new CustomEvent('rtldi-theme-change', {detail: {theme: theme}}));
+    }
+  }
+  applyAtlasTheme();
+  window.setInterval(applyAtlasTheme, 60 * 1000);
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) applyAtlasTheme();
+  });
+})();
+</script>
+</body>
+</html>

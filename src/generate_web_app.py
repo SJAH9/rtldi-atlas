@@ -10,14 +10,16 @@ from PIL import Image, ImageDraw, ImageFont
 SOURCE = Path(__file__).parent / 'web_app'
 DESTINATION = Path('outputs/html-atlas')
 PAGES = ('index.html', 'global_interactive.html', 'full_data.html', 'levers.html',
-         'regression.html', 'vdem.html', 'world_bank.html', 'about.html')
+         'regression.html', 'vdem.html', 'world_bank.html', 'about.html',
+         'print.html', 'translations.html', 'currency-editions.html')
 APP_HEAD = '''<!-- RTLDI app frame -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#16755f">
+<meta name="theme-color" content="#12344c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="icon" href="assets/icon-192.png" type="image/png">
 <link rel="stylesheet" href="embedded.css">
+<link rel="stylesheet" href="portal.css">
 <script src="bootstrap.js"></script>
 '''
 
@@ -42,9 +44,12 @@ def install_web_app(destination: Path = DESTINATION) -> None:
         if not path.exists():
             continue
         html = path.read_text(encoding='utf-8')
-        html = html.replace('<meta name="theme-color" content="#107e65">', '<meta name="theme-color" content="#16755f">')
+        html = html.replace('<meta name="theme-color" content="#107e65">', '<meta name="theme-color" content="#12344c">')
+        html = html.replace('<meta name="theme-color" content="#16755f">', '<meta name="theme-color" content="#12344c">')
         if '<!-- RTLDI app frame -->' not in html:
-            html = html.replace('<head>', '<head>\n' + APP_HEAD, 1)
+            html = html.replace('</head>', '\n' + APP_HEAD + '</head>', 1)
+        elif 'href="portal.css"' not in html:
+            html = html.replace('</head>', '<link rel="stylesheet" href="portal.css">\n</head>', 1)
         path.write_text(html, encoding='utf-8')
     print(f'Installable web-app frame written to {destination / "app.html"}')
 

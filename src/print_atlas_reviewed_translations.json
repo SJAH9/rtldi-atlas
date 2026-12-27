@@ -1,0 +1,130 @@
+{
+  "Right to Life Deficit Index for United Nations Member States": {
+    "fr": "Indice du déficit du droit à la vie des États membres de l’ONU",
+    "es": "Índice del déficit del derecho a la vida de los Estados miembros de la ONU"
+  },
+  "Right to Life Deficit Index | Euro area member states": {
+    "fr": "Indice du déficit du droit à la vie | États membres de la zone euro",
+    "es": "Índice del déficit del derecho a la vida | Estados miembros de la zona euro"
+  },
+  "GLOBAL CAPITAL EXCLUSIONS": {
+    "fr": "CAPITAUX EXCLUS (MONDE)",
+    "es": "CAPITAL EXCLUIDO (MUNDO)"
+  },
+  "RTLP SCORE": {
+    "fr": "SCORE RTLP",
+    "es": "PUNTUACIÓN RTLP"
+  },
+  "RTLP Score (R)": {
+    "fr": "Score RTLP (R)",
+    "es": "Puntuación RTLP (R)"
+  },
+  "Executive Description": {
+    "fr": "Présentation générale",
+    "es": "Resumen ejecutivo"
+  },
+  "Authorship and Production Disclosure": {
+    "fr": "Auteur et modalités de production",
+    "es": "Autoría y proceso de producción"
+  },
+  "Exclusion Map": {
+    "fr": "Carte des exclusions",
+    "es": "Mapa de exclusiones"
+  },
+  "Law enforcement accountability": {
+    "fr": "Responsabilité des forces de l’ordre",
+    "es": "Rendición de cuentas de las fuerzas del orden"
+  },
+  "Law Enforcement Accountability:": {
+    "fr": "Responsabilité des forces de l’ordre :",
+    "es": "Rendición de cuentas de las fuerzas del orden:"
+  },
+  "Identifying capital exclusions: lost potential GDP associated with missing foundational protections. Contextually bounded with a 25% institutional cap.": {
+    "fr": "Identifier les exclusions de capitaux : le PIB potentiel perdu en lien avec l’absence de garanties fondamentales. Estimation bornée par un plafond institutionnel de 25%.",
+    "es": "Identificar las exclusiones de capital: PIB potencial perdido asociado con la ausencia de garantías fundamentales. Estimación acotada por un límite institucional del 25%."
+  },
+  "The RTLDI — Right to Life Deficit Index — is taken from the source framework (Hubbard, Zenodo 10.5281/zenodo.19468550) and extended here to estimate potential GDP statistically associated with missing protections.": {
+    "fr": "Le RTLDI — indice du déficit du droit à la vie — est issu du cadre théorique initial (Hubbard, Zenodo 10.5281/zenodo.19468550). Il est étendu ici pour estimer le PIB potentiel statistiquement associé aux garanties manquantes.",
+    "es": "El RTLDI — índice del déficit del derecho a la vida — procede del marco teórico original (Hubbard, Zenodo 10.5281/zenodo.19468550) y se amplía aquí para estimar el PIB potencial asociado estadísticamente con las garantías ausentes."
+  },
+  "The Atlas calls this modeled quantity \"capital exclusions.\" The corrected 2026 cross-sectional model estimates $19.29T in bounded annual capital exclusions. It is not observed money, a causal estimate for any single lever, or a guaranteed reform dividend.": {
+    "fr": "L’Atlas désigne cette grandeur modélisée comme les « exclusions de capitaux ». Le modèle transversal corrigé de 2026 estime les exclusions annuelles de capitaux, après plafonnement, à $19.29T. Il ne s’agit ni d’argent observé, ni d’une estimation causale pour un levier isolé, ni d’un gain garanti à la suite d’une réforme.",
+    "es": "El Atlas denomina «exclusiones de capital» a esta magnitud modelizada. El modelo transversal corregido de 2026 estima exclusiones anuales de capital acotadas por valor de $19.29T. No se trata de dinero observado, de una estimación causal para una garantía aislada ni de un beneficio garantizado por una reforma."
+  },
+  "This 2026 Atlas applies the source RTLDI to all 193 UN Member States using V-Dem 2024 observations and the most recent World Bank baseline assembled for the edition. A population-weighted cross-sectional regression estimates the association between activated protections and GDP per capita. The projection is then bounded so the nine conditions are never assigned more than 25% of observed GDP.": {
+    "fr": "Cet Atlas 2026 applique le RTLDI d’origine aux 193 États membres de l’ONU en utilisant les observations V-Dem 2024 et les dernières données de référence de la Banque mondiale réunies pour cette édition. Une régression transversale pondérée par la population estime l’association entre les garanties en vigueur et le PIB par habitant. La projection est ensuite bornée : la part du PIB observé attribuée aux neuf conditions est plafonnée à 25%.",
+    "es": "Este Atlas 2026 aplica el RTLDI original a los 193 Estados miembros de la ONU mediante las observaciones V-Dem 2024 y los datos de referencia más recientes del Banco Mundial reunidos para la edición. Una regresión transversal ponderada por población estima la asociación entre las garantías vigentes y el PIB per cápita. La proyección se acota para que la atribución a las nueve condiciones no supere el 25% del PIB observado."
+  },
+  "Total modeled global capital exclusions: $19.29 trillion. This bounded cross-sectional estimate is associated with missing protections; it is not directly observed capital or a guaranteed causal effect.": {
+    "fr": "Total mondial modélisé des capitaux exclus : $19.29 billions. Cette estimation transversale bornée est associée aux garanties manquantes ; elle ne représente ni des capitaux directement observés ni un effet causal garanti.",
+    "es": "Total mundial modelizado de capital excluido: $19.29 billones. Esta estimación transversal acotada se asocia con las garantías ausentes; no constituye capital observado directamente ni un efecto causal garantizado."
+  },
+  "R is the simple average of nine binary indicators (0 = no protection, 1 = full protection). Eight indicators are derived from V-Dem country-year observations (2024 score year; current reproducible workflow targets v16) using the following thresholds (higher = stronger protection):": {
+    "fr": "R est la moyenne simple de neuf indicateurs binaires (0 = protection absente, 1 = protection présente). Huit indicateurs sont issus des observations par pays et par année de V-Dem (2024, année des scores ; le processus reproductible actuel utilise la v16) selon les seuils suivants (une valeur plus élevée correspond à une protection renforcée) :",
+    "es": "R es la media simple de nueve indicadores binarios (0 = protección ausente, 1 = protección presente). Ocho indicadores proceden de observaciones de V-Dem por país y año (2024, año de las puntuaciones; el procedimiento reproducible actual se orienta a la v16) según los umbrales siguientes (un valor mayor indica una protección más fuerte):"
+  },
+  "4. Protection Against Arbitrary Detention — v2xcl_acjst ≥ 0.5 5. Freedom from Torture — v2cltort ≥ 2.0": {
+    "fr": "4. Protection contre la détention arbitraire — v2xcl_acjst ≥ 0.5 5. Protection contre la torture — v2cltort ≥ 2.0",
+    "es": "4. Protección contra la detención arbitraria — v2xcl_acjst ≥ 0.5 5. Protección contra la tortura — v2cltort ≥ 2.0"
+  },
+  "ΔG (per-capita) = min( η × (1 − R) × G₀ , 0.25 × G₀ ) with operational η=0.36. The regression estimate is 0.356; the separate 25% contextual cap bounds attribution. G₀ is the most recent published GDP per capita used by this edition. Total capital exclusions = ΔG × population.": {
+    "fr": "ΔG (par habitant) = min( η × (1 − R) × G₀ , 0.25 × G₀ ) avec η opérationnel=0.36. L’estimation de la régression est de 0.356 ; le plafond contextuel distinct de 25% limite l’attribution. G₀ est la valeur publiée la plus récente du PIB par habitant utilisée dans cette édition. Exclusions totales de capitaux = ΔG × population.",
+    "es": "ΔG (per cápita) = min( η × (1 − R) × G₀ , 0.25 × G₀ ) con η operativo=0.36. La estimación de la regresión es 0.356; el límite contextual independiente del 25% acota la atribución. G₀ es el PIB per cápita publicado más reciente utilizado en esta edición. Exclusiones totales de capital = ΔG × población."
+  },
+  "Begin with R, the share of nine protections meeting the operational thresholds. Read the green/red lever strip to identify which conditions are present, then inspect each raw value rather than treating the binary classification as the whole observation. G₀ is the GDP-per-capita baseline. ΔG is the bounded per-capita capital-exclusion estimate; the national total multiplies ΔG by population.": {
+    "fr": "Commencez par R, la proportion des neuf garanties qui satisfont aux seuils opérationnels. La bande verte et rouge indique les conditions présentes ; examinez ensuite chaque valeur brute, car la classification binaire ne résume pas toute l’observation. G₀ est le PIB par habitant de référence. ΔG est l’estimation bornée des capitaux exclus par habitant ; le total national est le produit de ΔG par la population.",
+    "es": "Comience por R, la proporción de las nueve garantías que cumplen los umbrales operativos. La franja verde y roja identifica las condiciones presentes; examine después cada valor bruto, pues la clasificación binaria no contiene toda la observación. G₀ es el PIB per cápita de referencia. ΔG es la estimación acotada del capital excluido por persona; el total nacional multiplica ΔG por la población."
+  },
+  "Regional pages support comparison inside a shared geographic context. Nation pages support diagnosis of one country. The Eurozone report applies the same global coefficient to a shared-currency subset. Lever-level amounts allocate a country's bounded total across missing components; they are not nine independent causal estimates.": {
+    "fr": "Les pages régionales permettent de comparer des pays dans un même contexte géographique. Les fiches nationales permettent d’étudier un pays. Le rapport sur la zone euro applique le même coefficient mondial aux pays partageant une monnaie. Les montants par levier répartissent le total national plafonné entre les composantes manquantes ; ils ne constituent pas neuf estimations causales indépendantes.",
+    "es": "Las páginas regionales facilitan la comparación dentro de un contexto geográfico común. Las fichas nacionales permiten estudiar un país. El informe de la zona euro aplica el mismo coeficiente mundial a los países que comparten una moneda. Los importes por garantía distribuyen el total nacional acotado entre los componentes ausentes; no son nueve estimaciones causales independientes."
+  },
+  "Policymakers and civil society can use the profiles to identify candidate reforms and questions for deeper investigation. Analysts should use the Full Data View and source fields for comparison. Investors should treat the results as one governance-risk lens, not as investment advice or a forecast.": {
+    "fr": "Les décideurs publics et la société civile peuvent utiliser ces fiches pour identifier des pistes de réforme et des questions à approfondir. Les analystes peuvent comparer les données complètes et les champs sources. Les investisseurs peuvent utiliser les résultats comme un éclairage sur le risque de gouvernance, sans y voir un conseil en investissement ni une prévision.",
+    "es": "Los responsables de políticas públicas y la sociedad civil pueden utilizar las fichas para identificar posibles reformas y cuestiones que requieren un estudio más profundo. Los analistas pueden comparar los datos completos y los campos de origen. Los inversores pueden considerar los resultados como una perspectiva sobre el riesgo de gobernanza, sin interpretarlos como asesoramiento de inversión ni como previsión."
+  },
+  "Association is not causal identification. The regression is cross-sectional and may reflect omitted variables, reverse causation, measurement error, model specification, and common causes of both institutional protection and GDP. The one-year growth check reported in the evidence section is not statistically significant.": {
+    "fr": "Une association ne suffit pas à identifier un effet causal. La régression est transversale et peut refléter des variables omises, une causalité inverse, des erreurs de mesure, la spécification du modèle ou des causes communes aux garanties institutionnelles et au PIB. Le test de croissance sur un an présenté dans la section des éléments de preuve n’est pas statistiquement significatif.",
+    "es": "Una asociación no permite identificar por sí sola un efecto causal. La regresión es transversal y puede reflejar variables omitidas, causalidad inversa, errores de medición, la especificación del modelo o causas comunes de la protección institucional y el PIB. La comprobación del crecimiento de un año expuesta en la sección de evidencia no es estadísticamente significativa."
+  },
+  "R uses V-Dem 2024 observations paired with the freshest World Bank values assembled for the 2026 baseline. Binarization thresholds and proxy choices are RTLDI Atlas Project operationalizations. Missing socioeconomic observations are conservatively scored as lever 9 absent. Current-US-dollar GDP includes exchange-rate and price-level movement.": {
+    "fr": "R repose sur les observations V-Dem 2024, associées aux valeurs les plus récentes de la Banque mondiale réunies pour la référence 2026. Les seuils de binarisation et les indicateurs de substitution sont définis par le projet Atlas RTLDI. En l’absence d’observations socio-économiques, le levier 9 est prudemment classé comme absent. Le PIB en dollars américains courants inclut les variations des taux de change et des prix.",
+    "es": "R utiliza observaciones V-Dem 2024 combinadas con los valores más recientes del Banco Mundial reunidos para la referencia 2026. Los umbrales de clasificación binaria y los indicadores indirectos son definidos por el proyecto Atlas RTLDI. Cuando faltan observaciones socioeconómicas, se clasifica de forma conservadora la garantía 9 como ausente. El PIB en dólares estadounidenses corrientes incluye las variaciones de los tipos de cambio y los precios."
+  },
+  "The operational eta is 0.36, based on a corrected estimate of 0.356. The separate 25% contextual cap prevents the model from assigning more than one quarter of observed GDP to the nine conditions. That bound limits the claim but does not establish the counterfactual. Whether any measured exclusion is realized after reform depends on industry, resources, human capital, geography, conflict, history, implementation quality, and other conditions outside this reduced model.": {
+    "fr": "Le coefficient eta opérationnel est de 0.36, sur la base d’une estimation corrigée de 0.356. Le plafond contextuel distinct de 25% empêche le modèle d’attribuer aux neuf conditions plus du quart du PIB observé. Cette borne limite la portée de l’estimation, sans établir le scénario contrefactuel. La récupération éventuelle des capitaux exclus après une réforme dépend de l’industrie, des ressources, du capital humain, de la géographie, des conflits, de l’histoire, de la qualité de la mise en œuvre et d’autres conditions extérieures à ce modèle réduit.",
+    "es": "El coeficiente eta operativo es 0.36, basado en una estimación corregida de 0.356. El límite contextual independiente del 25% impide al modelo atribuir a las nueve condiciones más de una cuarta parte del PIB observado. Ese límite acota la afirmación, sin establecer el escenario contrafactual. La eventual recuperación del capital excluido tras una reforma depende de la industria, los recursos, el capital humano, la geografía, los conflictos, la historia, la calidad de la aplicación y otras condiciones ajenas a este modelo reducido."
+  },
+  "Membership note: Bulgaria is included because it adopted the euro on January 1, 2026. The scope excludes Andorra, Monaco, San Marino, Vatican City, Kosovo, and Montenegro because they are not Eurozone member states, even where the euro is used.": {
+    "fr": "Note d’adhésion : la Bulgarie est incluse car elle a adopté l’euro le 1er janvier 2026. Le périmètre exclut Andorre, Monaco, Saint-Marin, le Vatican, le Kosovo et le Monténégro, qui ne sont pas membres de la zone euro même lorsque cette monnaie y est utilisée.",
+    "es": "Nota de pertenencia: Bulgaria está incluida porque adoptó el euro el 1 de enero de 2026. Se excluyen Andorra, Mónaco, San Marino, Ciudad del Vaticano, Kosovo y Montenegro, que no son miembros de la zona euro incluso cuando utilizan esa moneda."
+  },
+  "All monetary figures in this report use World Bank GDP per capita in current local currency (NY.GDP.PCAP.CN), identified as Euro in the country metadata. The model is applied directly to these euro-denominated baselines, with matching-year World Bank population (SP.POP.TOTL). No USD exchange-rate conversion is applied. Historical values for Bulgaria before its 2026 euro adoption are retrospectively denominated by the World Bank at its irrevocable conversion rate; they are not actual euros in circulation in those years. The 21-member model sum includes this retrospective baseline and is not an official historical euro-area aggregate.": {
+    "fr": "Tous les montants de ce rapport utilisent le PIB par habitant en monnaie locale courante de la Banque mondiale (NY.GDP.PCAP.CN), identifié en euros dans les métadonnées nationales. Le modèle est appliqué directement à ces valeurs de référence en euros, avec la population correspondante de la même année (SP.POP.TOTL). Aucune conversion depuis l’USD n’est appliquée. Les valeurs historiques de la Bulgarie antérieures à son adoption de l’euro en 2026 sont libellées rétrospectivement par la Banque mondiale à son taux de conversion irrévocable ; elles ne correspondent pas à des euros effectivement en circulation ces années-là. La somme modélisée des 21 membres comprend cette référence rétrospective et ne constitue pas un agrégat historique officiel de la zone euro.",
+    "es": "Todos los importes de este informe utilizan el PIB per cápita en moneda local corriente del Banco Mundial (NY.GDP.PCAP.CN), identificado en euros en los metadatos nacionales. El modelo se aplica directamente a estas referencias en euros, con la población del Banco Mundial del año correspondiente (SP.POP.TOTL). No se aplica ninguna conversión desde USD. Los valores históricos de Bulgaria anteriores a su adopción del euro en 2026 están denominados retrospectivamente por el Banco Mundial a su tipo de conversión irrevocable; no corresponden a euros efectivamente en circulación en esos años. La suma modelizada de los 21 miembros incluye esta referencia retrospectiva y no constituye un agregado histórico oficial de la zona euro."
+  },
+  "The corrected 2026 score table uses V-Dem Country-Year Core v15 and 2024 country-year observations. The current update workflow targets Country-Year Core v16. The repository does not redistribute the large raw source artifact.": {
+    "fr": "Le tableau corrigé des scores 2026 repose sur V-Dem Country-Year Core v15 et sur les observations par pays et par année de 2024. Le processus actuel de mise à jour vise Country-Year Core v16. Le dépôt ne redistribue pas le volumineux fichier source brut.",
+    "es": "La tabla corregida de puntuaciones de 2026 utiliza V-Dem Country-Year Core v15 y las observaciones por país y año de 2024. El procedimiento de actualización actual se orienta a Country-Year Core v16. El repositorio no redistribuye el voluminoso archivo fuente original."
+  },
+  "For exact replication, download the v15 artifact identified above and export the required columns as data/raw/V-Dem-CY-Core-v15.csv. For a current-data update, download Core v16, then run python3 -m src.build_atlas --year 2026 --eta 0.36.": {
+    "fr": "Pour une réplication exacte, téléchargez le fichier v15 identifié ci-dessus et exportez les colonnes requises dans data/raw/V-Dem-CY-Core-v15.csv. Pour une mise à jour avec les données actuelles, téléchargez Core v16 puis exécutez python3 -m src.build_atlas --year 2026 --eta 0.36.",
+    "es": "Para una replicación exacta, descargue el archivo v15 identificado arriba y exporte las columnas requeridas a data/raw/V-Dem-CY-Core-v15.csv. Para actualizar con datos actuales, descargue Core v16 y ejecute python3 -m src.build_atlas --year 2026 --eta 0.36."
+  },
+  "Primary data: V-Dem Country-Year Core v15 (2024 observation year), World Bank World Development Indicators, and the canonical RTLDI 2026 processed member-state table. The current fresh-data workflow targets V-Dem v16, which is an update rather than guaranteed bit-for-bit replication. Scope is the 21 euro-area member states as of 2026.": {
+    "fr": "Données primaires : V-Dem Country-Year Core v15 (année d’observation 2024), Indicateurs du développement dans le monde de la Banque mondiale et tableau de référence RTLDI 2026 des États membres. Le processus actuel de mise à jour vise V-Dem v16 : il s’agit d’une actualisation et non d’une réplication exacte garantie. Le périmètre comprend les 21 États membres de la zone euro en 2026.",
+    "es": "Datos primarios: V-Dem Country-Year Core v15 (año de observación 2024), Indicadores del Desarrollo Mundial del Banco Mundial y tabla de referencia de los Estados miembros del RTLDI 2026. El proceso actual de actualización se orienta a V-Dem v16, lo que constituye una actualización y no una replicación exacta garantizada. El alcance incluye los 21 Estados miembros de la zona euro en 2026."
+  },
+  "The canonical atlas model is a population-weighted cross-sectional regression of log GDP per capita on activated-lever count. It estimates association with the level of GDP per capita, not a causal time-series growth effect.": {
+    "fr": "Le modèle de référence de l’Atlas est une régression transversale pondérée par la population du logarithme du PIB par habitant sur le nombre de garanties en vigueur. Il estime l’association avec le niveau du PIB par habitant, sans établir un effet causal sur sa croissance dans le temps.",
+    "es": "El modelo de referencia del Atlas es una regresión transversal ponderada por población del logaritmo del PIB per cápita sobre el número de garantías vigentes. Estima una asociación con el nivel del PIB per cápita, sin establecer un efecto causal sobre su crecimiento en el tiempo."
+  },
+  "Statistical significance is not causal identification. Omitted variables, reverse causation, proxy validity, binary thresholds, and source-year mismatch remain. The 25% cap limits attribution but does not resolve those identification problems.": {
+    "fr": "La significativité statistique ne suffit pas à identifier un effet causal. Les variables omises, la causalité inverse, la validité des indicateurs de substitution, les seuils binaires et les écarts entre années de référence demeurent. Le plafond de 25% limite l’attribution sans résoudre ces problèmes d’identification.",
+    "es": "La significación estadística no identifica por sí sola un efecto causal. Persisten las variables omitidas, la causalidad inversa, la validez de los indicadores indirectos, los umbrales binarios y los desfases entre años de referencia. El límite del 25% acota la atribución sin resolver esos problemas de identificación."
+  },
+  "The Eurozone choropleth uses the same Mollweide equal-area projection and shared RTLDI atlas 0-1 R scale as the UN atlas. The subset map makes the shared-currency area visible as a capital-exclusion diagnostic without changing the underlying score design.": {
+    "fr": "La carte choroplèthe de la zone euro utilise la même projection équivalente de Mollweide et la même échelle R de 0-1 de l’Atlas RTLDI des États membres de l’ONU. La carte de cette zone monétaire commune permet d’examiner les capitaux exclus tout en conservant la méthode de calcul des scores.",
+    "es": "El mapa coroplético de la zona euro utiliza la misma proyección equivalente de Mollweide y la misma escala R de 0-1 del Atlas RTLDI de los Estados miembros de la ONU. El mapa de esta zona de moneda común permite examinar el capital excluido manteniendo el método de cálculo de las puntuaciones."
+  }
+}

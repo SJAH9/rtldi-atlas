@@ -1,9 +1,11 @@
 (() => {
   const pages = new Map([
     ['index.html', 'Overview'], ['global_interactive.html', 'Map'],
-    ['full_data.html', 'Full Data'], ['levers.html', 'Levers'],
+    ['full_data.html', 'Country data'], ['levers.html', 'Levers'],
     ['regression.html', 'Regression'], ['vdem.html', 'Sources'],
     ['world_bank.html', 'Sources'], ['about.html', 'About'],
+    ['print.html', 'Print Atlas'], ['translations.html', 'Translations'],
+    ['currency-editions.html', 'Currency editions'],
   ]);
   const base = new URL('./', location.href);
   const frame = document.querySelector('#atlas-view');
@@ -39,7 +41,9 @@
     const filename = new URL(view, base).pathname.split('/').pop();
     document.querySelectorAll('a[data-view]').forEach(link => {
       const sourcePage = ['levers.html', 'regression.html', 'vdem.html', 'world_bank.html'].includes(filename);
-      if (link.dataset.view === filename || (sourcePage && link.closest('.atlas-footer') && link.dataset.view === 'vdem.html')) link.setAttribute('aria-current', 'page');
+      if (link.dataset.view === filename ||
+          (sourcePage && link.closest('#atlas-navigation') && link.dataset.view === 'levers.html') ||
+          (sourcePage && link.closest('.atlas-footer') && link.dataset.view === 'vdem.html')) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
     frame.title = 'RTLDI Atlas: ' + pages.get(filename);
@@ -157,7 +161,7 @@
   function updateTheme() {
     const hour = new Date().getHours();
     document.documentElement.dataset.theme = hour < 7 || hour >= 19 ? 'night' : 'day';
-    document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--atlas-surface').trim();
+    document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--atlas-masthead').trim();
   }
   updateTheme();
   setInterval(updateTheme, 60000);

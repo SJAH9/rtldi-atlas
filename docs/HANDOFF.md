@@ -1,6 +1,10 @@
 # RTLDI Atlas Handoff Notes
 
-Last updated after publishing release `v2026.8.8` on `main`.
+Last updated for release `v2026.8.9` on `main`.
+
+## v2026.8.9 — International print editions
+
+Approved by Sid J.A. Hubbard on 27 December 2026. The publication portal offers the complete English, French and Spanish PDFs and a single English web edition with external translation tools. The preceding English, Eurozone and numerical records are preserved byte-for-byte. The new PDF files are copies of the approved translation proofs. See `docs/releases/v2026.8.9.md` for checksums and release links.
 
 ## Web App Frame
 

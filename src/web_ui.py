@@ -303,10 +303,10 @@ SITE_CHROME_CSS = """
 _PRIMARY_LINKS = (
     ("overview", "Overview", "index.html"),
     ("map", "Map", "global_interactive.html"),
-    ("data", "Full Data", "full_data.html"),
-    ("levers", "Levers", "levers.html"),
-    ("regression", "Regression", "regression.html"),
-    ("sources", "Sources", "vdem.html"),
+    ("data", "Country data", "full_data.html"),
+    ("levers", "Methods", "levers.html"),
+    ("print", "Print Atlas", "print.html"),
+    ("translations", "Translations", "translations.html"),
     ("about", "About", "about.html"),
 )
 
@@ -322,27 +322,25 @@ def site_header(
     page_label: str,
     *,
     prefix: str = "",
-    pdf_href: str = "../atlas/RTLDI_ATLAS_2026_ebook.pdf?v=2026.8.5",
 ) -> str:
-    primary_active = "sources" if active in {"vdem", "world_bank"} else active
+    primary_active = "levers" if active in {"vdem", "world_bank", "regression", "sources"} else active
     links = "".join(
         _link(prefix + href, label, key, primary_active)
         for key, label, href in _PRIMARY_LINKS
     )
-    print_link = _link(pdf_href, "Print Atlas", "print", active, "site-print-link")
     return f"""<header class="site-header">
   <div class="site-header-inner">
     <a class="site-brand" href="{escape(prefix + 'index.html')}">
       <span class="site-brand-mark" aria-hidden="true">R</span>
       <span class="site-brand-copy">
-        <span class="site-brand-name">RTLDI ATLAS 2026</span>
-        <span class="site-page-label">{escape(page_label)}</span>
+        <span class="site-brand-name">RTLDI Atlas</span>
+        <span class="site-page-label">2026 · {escape(page_label)}</span>
       </span>
     </a>
-    <nav class="site-primary-nav" aria-label="Primary">{links}{print_link}</nav>
+    <nav class="site-primary-nav" aria-label="Primary">{links}</nav>
     <details class="site-mobile-menu">
       <summary>Menu</summary>
-      <nav class="site-mobile-links" aria-label="Primary mobile">{links}{print_link}</nav>
+      <nav class="site-mobile-links" aria-label="Primary mobile">{links}</nav>
     </details>
   </div>
 </header>"""
@@ -353,7 +351,10 @@ def site_footer(*, prefix: str = "") -> str:
   <div class="site-footer-credit"><strong><a href="{escape(prefix + 'about.html')}">RTLDI Atlas Project</a></strong><br>Open-source atlas, data pipeline, and generated outputs released under the MIT License.</div>
   <nav class="site-footer-links" aria-label="Project information">
     <a href="{escape(prefix + 'about.html')}">About &amp; citation</a>
-    <a href="../../donate.html">Support the atlas</a>
+    <a href="{escape(prefix + 'vdem.html')}">Sources</a>
+    <a href="{escape(prefix + 'print.html')}">Print Atlas</a>
+    <a href="{escape(prefix + 'translations.html')}">Translations</a>
+    <a href="https://sjah9.github.io/rtldi-atlas/donate.html">Support the atlas</a>
     <a href="https://github.com/SJAH9/rtldi-atlas">GitHub repository</a>
   </nav>
 </footer>"""
@@ -374,8 +375,9 @@ def context_nav(active: str, *, prefix: str = "") -> str:
     else:
         return ""
     rendered = "".join(
-        f'<a class="site-context-link" href="{escape(prefix + href)}"'
-        f'{" aria-current=\"page\"" if key == active else ""}>{escape(text)}</a>'
+        '<a class="site-context-link" href="' + escape(prefix + href) + '"'
+        + (' aria-current="page"' if key == active else '')
+        + '>' + escape(text) + '</a>'
         for key, text, href in links
     )
     return f'<nav class="site-context-nav" aria-label="{escape(label)}"><span class="site-context-label">{escape(label)}</span>{rendered}</nav>'

@@ -1,10 +1,12 @@
 :root {
-  --atlas-surface:#fcfdfc; --atlas-soft:#f1f4f2; --atlas-ink:#202725;
-  --atlas-muted:#596660; --atlas-rule:#d5ded8; --atlas-accent:#16755f;
-  --atlas-water:#eaf0ed; --atlas-land:#e0e7e2;
+  --atlas-surface:#ffffff; --atlas-soft:#eef4f8; --atlas-ink:#172b3c;
+  --atlas-muted:#4d6272; --atlas-rule:#cbd8e1; --atlas-accent:#17628d;
+  --atlas-masthead:#12344c; --atlas-on-masthead:#ffffff;
+  --atlas-water:#edf3f7; --atlas-land:#e1e8ec;
 }
 html[data-theme="night"] {
-  --atlas-surface:#191d1c; --atlas-soft:#222725; --atlas-ink:#e7ece9;
-  --atlas-muted:#a5b2aa; --atlas-rule:#35403a; --atlas-accent:#78bdaa;
-  --atlas-water:#191d1c; --atlas-land:#303a34;
+  --atlas-surface:#14222d; --atlas-soft:#1c303e; --atlas-ink:#ebf1f5;
+  --atlas-muted:#b3c5d2; --atlas-rule:#3b5264; --atlas-accent:#8bc8ed;
+  --atlas-masthead:#0c2436; --atlas-on-masthead:#ffffff;
+  --atlas-water:#14222d; --atlas-land:#303f4a;
 }

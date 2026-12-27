@@ -13,6 +13,21 @@ The **RTLDI Atlas** in this repository (code, data processing pipeline, document
 
 ## Releases
 
+### v2026.8.9: International print editions and website redesign
+
+Approved 27 December 2026. The redesigned Atlas introduces an Overview focused
+on the economic opportunity of protecting life, direct access to the published
+country records, a Print Atlas page, and a Translations page. The full 290-page
+Atlas is available in English, French and Spanish for free offline reading and
+printing. Automatic web translation operates on the single English web edition.
+The English PDF and all released national figures, source dates and monetary
+units remain the reference. The previously published Eurozone companion is
+available in euros. This release introduces no new calculation or data vintage.
+
+- [Print Atlas and printing instructions](https://sjah9.github.io/rtldi-atlas/outputs/html-atlas/print.html)
+- [Translations and offline editions](https://sjah9.github.io/rtldi-atlas/outputs/html-atlas/translations.html)
+- [v2026.8.9 release notes and checksums](docs/releases/v2026.8.9.md)
+
 ### v2026.8.8: World Bank Eurozone data in the print Atlas
 
 The featured update restores the Eurozone report's originally intended data
@@ -65,10 +80,7 @@ Direct deployed atlas links:
 
 ### Web App Frame and Installation
 
-The Overview and embedded pages share the frame's neutral palette and restrained
-teal accent. The introduction remains available under "About this index," with
-four headline metrics in a compact strip. The top navigation contains Overview,
-Map, Full Data, and About. A Sources link in the footer opens the existing
+The Overview leads with the published world map, the economic opportunity, four headline metrics and paths into the evidence. The top navigation contains Overview, Map, Country data, Methods, Print Atlas, Translations and About. A Sources link in the footer opens the existing
 sources page, whose contextual navigation includes Levers, Regression, V-Dem,
 and World Bank. Header and footer fit their contents;
 both navigation menus become expandable when space is limited. Fullscreen
